@@ -164,3 +164,46 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .75r
 @media (prefers-reduced-motion: reduce) {
     .btn { transition: none; }
 }
+
+/* 5. Integración del sistema de rescates: Actividad 6 */
+.page-heading { margin: 1.6rem 0; }
+.page-heading h1 { font-size: clamp(2rem, 4vw, 3.6rem); overflow-wrap: anywhere; }
+nav a[aria-current="page"] { background: var(--secondary); color: var(--ink); font-weight: 700; }
+.content-panel { margin-bottom: 1rem; box-shadow: var(--shadow); }
+.content-panel > p, .dashboard-intro > p { margin-top: .7rem; }
+.dashboard-intro { grid-template-columns: 1fr; }
+.dashboard-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.dashboard-card { grid-template-columns: 1fr; align-content: start; gap: .75rem; }
+.dashboard-card .btn { justify-self: start; }
+.btn { text-decoration: none; }
+.report-form { margin-top: 1.2rem; }
+.form-shell, .priority-group { min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; margin: 0 0 1rem; }
+legend { font-weight: 700; padding: 0 .4rem; }
+.field textarea { width: 100%; min-width: 0; resize: vertical; font: inherit; padding: .7rem; border: 1px solid #a69b8e; border-radius: 7px; }
+.field textarea:focus { outline: 3px solid var(--focus); outline-offset: 2px; box-shadow: 0 0 0 4px #dceaf4; }
+.description-field { margin-bottom: 1rem; }
+.radio-option { display: flex; align-items: center; gap: .5rem; padding: .45rem 0; }
+.radio-option input { accent-color: var(--primary); flex-shrink: 0; }
+.table-panel { margin-top: 1rem; min-width: 0; }
+.rescue-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.rescue-table caption { text-align: left; font-weight: 700; padding: .5rem 0; }
+.rescue-table th, .rescue-table td { padding: .8rem .55rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.rescue-table th { background: var(--secondary); }
+.rescue-table th:last-child { width: 40%; }
+.rescue-table tbody tr:hover { background: var(--canvas); }
+@media (min-width: 768px) and (max-width: 1050px) {
+    .rescue-table th, .rescue-table td { padding: .5rem .35rem; font-size: .85rem; }
+    .rescue-table .badge { font-size: .7rem; padding: .25rem .4rem; }
+}
+@media (max-width: 767px) {
+    .sidebar nav { grid-template-columns: 1fr; }
+    .dashboard-grid { grid-template-columns: 1fr; }
+    .form-shell, .priority-group { padding: .75rem; }
+    .report-form .actions > * { flex: 1 1 100%; }
+    .rescue-table, .rescue-table tbody, .rescue-table tr, .rescue-table td { display: block; width: 100%; }
+    .rescue-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .rescue-table tbody tr { border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: .8rem; padding: .5rem; box-shadow: var(--shadow); }
+    .rescue-table td { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: .6rem; }
+    .rescue-table td::before { content: attr(data-label); font-weight: 700; color: var(--muted); }
+    .rescue-table td:last-child { border: 0; }
+}

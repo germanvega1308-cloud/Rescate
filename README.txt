@@ -1,19 +1,10 @@
-Huellas de Esperanza
-Prototipo académico HTML5
+Huellas de Esperanza — Actividad 6
+Diseño adaptable con Nido Animal UI
 
-Archivos incluidos:
-- index.html: presentación del sistema y navegación.
-- reportar.html: formulario de ingreso de reportes.
-- rescates.html: listado tabular de casos de ejemplo.
-- assets/img/: carpeta reservada para imágenes.
+index.html: Dashboard.
+reportar.html: formulario con validación HTML nativa.
+rescates.html: casos ficticios y tabla adaptable.
+style.css: tokens y componentes originales del UI Kit, más reglas de integración.
 
-Para revisar:
-1. Extraiga el archivo ZIP.
-2. Abra index.html en un navegador.
-3. Navegue por las tres páginas y pruebe los controles del formulario.
-4. Valide cada documento HTML en https://validator.w3.org/
-
-Alcance: prototipo estructural HTML5, sin CSS, JavaScript, servidor ni base de datos.
-Los casos que aparecen en el listado son ficticios.
-GitHub: crear/usar la rama feature/maquetacion-html y luego integrar en develop,
-según las instrucciones de la guía y desde la cuenta del estudiante.
+Abrir index.html y navegar entre las tres páginas. Probar escritorio, tablet y móvil con F12. En móviles la navegación es vertical y los registros se presentan como fichas. No hay JavaScript ni persistencia de datos.
+Rama: feature/responsive-layout.

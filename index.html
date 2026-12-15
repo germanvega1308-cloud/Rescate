@@ -1,47 +1,125 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Huellas de Esperanza | index</title>
-</head>
-<body>
-<header>
-<p><strong>Huellas de Esperanza</strong></p>
-<h1>Prototipo estructural para el registro y seguimiento de animales rescatados</h1>
-<nav aria-label="Menú principal">
-<ul>
-<li><a href="index.html">Página principal</a></li>
-<li><a href="reportar.html">Crear reporte</a></li>
-<li><a href="rescates.html">Consultar registros</a></li>
-</ul>
-</nav>
-</header>
-<main>
-<section>
-<h2>Bienvenido</h2>
-<p>Facilitar el registro inicial de animales que llegan al refugio, organizar los datos esenciales de cada caso y ofrecer una consulta sencilla de los rescates ingresados.</p>
-<p>El prototipo está dirigido a un refugio que recibe reportes de perros, gatos y ejemplares de fauna silvestre. La página de inicio presenta el propósito del sistema y orienta al usuario hacia las funciones principales. La página de registro reúne los datos mínimos para identificar el caso y describir las condiciones en que fue encontrado el animal. Finalmente, la página de rescates presenta una relación organizada de casos de ejemplo, lo que permite revisar rápidamente su categoría y prioridad.</p>
-</section>
-<section>
-<h2>¿Cómo utilizar el prototipo?</h2>
-<article>
-<h3>Registrar un caso</h3>
-<p>Ingrese a la opción «Crear reporte» y complete los campos disponibles con la información conocida del animal.</p>
-</article>
-<article>
-<h3>Consultar información</h3>
-<p>Acceda a «Consultar registros» para revisar los casos de demostración organizados en una tabla.</p>
-</article>
-</section>
-<section>
-<h2>Alcance de esta versión</h2>
-<p>Esta entrega corresponde a una estructura HTML5. No almacena datos en una base de datos ni utiliza hojas de estilo CSS o programación JavaScript.</p>
-</section>
-</main>
-<footer>
-<p>Proyecto académico · Desarrollo de Sistemas Informáticos</p>
-<p>Universidad Técnica de Manabí</p>
-</footer>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Huellas de Esperanza | Panel de rescates
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip" href="#contenido">
+   Saltar al contenido
+  </a>
+  <header class="sidebar">
+   <a class="brand" href="index.html">
+    <span aria-hidden="true" class="brand-mark">
+     H
+    </span>
+    <span>
+     Huellas
+     <span class="brand-small">
+      DE ESPERANZA
+     </span>
+    </span>
+   </a>
+   <nav aria-label="Menú principal">
+    <p class="nav-title">
+     GESTIÓN DE RESCATES
+    </p>
+    <a aria-current="page" href="index.html">
+     01 · Dashboard
+    </a>
+    <a href="reportar.html">
+     02 · Crear reporte
+    </a>
+    <a href="rescates.html">
+     03 · Consultar registros
+    </a>
+   </nav>
+   <div class="sidebar-note">
+    <strong>
+     Nido Animal UI
+    </strong>
+    <p>
+     Diseño adaptable · Unidad 3
+    </p>
+   </div>
+  </header>
+  <main class="workspace" id="contenido">
+   <div class="topline">
+    <span>
+     HUELLAS DE ESPERANZA / ORGANIZACIÓN Y SEGUIMIENTO
+    </span>
+    <span class="version">
+     Actividad 6
+    </span>
+   </div>
+   <div class="page-heading">
+    <p class="eyebrow">
+     SISTEMA DE RESCATE Y ADOPCIÓN
+    </p>
+    <h1>
+     Panel de rescates
+    </h1>
+   </div>
+   <section class="intro dashboard-intro">
+    <h2>
+     Bienvenido al refugio
+    </h2>
+    <p>
+     Facilitar el registro inicial de animales que llegan al refugio, organizar los datos esenciales de cada caso y ofrecer una consulta sencilla de los rescates ingresados.
+    </p>
+    <p>
+     El prototipo está dirigido a un refugio que recibe reportes de perros, gatos y ejemplares de fauna silvestre. La página de inicio presenta el propósito del sistema y orienta al usuario hacia las funciones principales. La página de registro reúne los datos mínimos para identificar el caso y describir las condiciones en que fue encontrado el animal. Finalmente, la página de rescates presenta una relación organizada de casos de ejemplo, lo que permite revisar rápidamente su categoría y prioridad.
+    </p>
+   </section>
+   <section class="panel content-panel">
+    <h2>
+     ¿Cómo utilizar el prototipo?
+    </h2>
+    <div class="dashboard-grid">
+     <article class="card dashboard-card">
+      <h3>
+       Registrar un caso
+      </h3>
+      <p>
+       Ingrese a la opción «Crear reporte» y complete los campos disponibles con la información conocida del animal.
+      </p>
+      <a class="btn btn-primary" href="reportar.html">
+       Crear reporte
+      </a>
+     </article>
+     <article class="card dashboard-card">
+      <h3>
+       Consultar información
+      </h3>
+      <p>
+       Acceda a «Consultar registros» para revisar los casos de demostración organizados en una tabla.
+      </p>
+      <a class="btn btn-primary" href="rescates.html">
+       Consultar registros
+      </a>
+     </article>
+    </div>
+   </section>
+   <section class="panel content-panel">
+    <h2>
+     Alcance de esta versión
+    </h2>
+    <p>
+     Esta versión integra HTML5 y el sistema de componentes Nido Animal mediante CSS3, con navegación y distribución adaptables. Los datos son demostrativos; no se almacenan en una base de datos ni se utiliza JavaScript.
+    </p>
+   </section>
+   <footer>
+    <p>
+     Proyecto académico · Desarrollo de Sistemas Informáticos
+    </p>
+    <p>
+     Universidad Técnica de Manabí
+    </p>
+   </footer>
+  </main>
+ </body>
 </html>

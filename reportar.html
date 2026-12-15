@@ -1,58 +1,165 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Huellas de Esperanza | reportar</title>
-</head>
-<body>
-<header>
-<p><strong>Huellas de Esperanza</strong></p>
-<h1>Prototipo estructural para el registro y seguimiento de animales rescatados</h1>
-<nav aria-label="Menú principal">
-<ul>
-<li><a href="index.html">Página principal</a></li>
-<li><a href="reportar.html">Crear reporte</a></li>
-<li><a href="rescates.html">Consultar registros</a></li>
-</ul>
-</nav>
-</header>
-<main>
-<section>
-<h2>Formulario de registro</h2>
-<p>Complete los campos con información clara. Si algún dato no se conoce, evite inventarlo y describa únicamente lo observado.</p>
-<form action="#" method="get">
-<fieldset>
-<legend>Información del animal</legend>
-<p><label for="titulo">Título del caso o nombre provisional:</label><br>
-<input type="text" id="titulo" name="titulo" required></p>
-<p><label for="categoria">Tipo de animal:</label><br>
-<select id="categoria" name="categoria" required>
-<option value="">Seleccione una opción</option>
-<option value="Perros">Perros</option>
-<option value="Gatos">Gatos</option>
-<option value="Fauna Silvestre">Fauna Silvestre</option>
-</select></p>
-<fieldset>
-<legend>Prioridad de atención</legend>
-<p><input type="radio" id="alta" name="urgencia" value="Alta" required>
-<label for="alta">Alta – requiere atención prioritaria</label></p>
-<p><input type="radio" id="media" name="urgencia" value="Media">
-<label for="media">Media – requiere revisión</label></p>
-<p><input type="radio" id="baja" name="urgencia" value="Baja">
-<label for="baja">Baja – situación estable según lo observado</label></p>
-</fieldset>
-<p><label for="descripcion">Descripción del hallazgo:</label><br>
-<textarea id="descripcion" name="descripcion" rows="6" cols="55" required></textarea></p>
-<p><button type="submit">Enviar reporte</button>
-<button type="reset">Limpiar campos</button></p>
-</fieldset>
-</form>
-</section>
-</main>
-<footer>
-<p>Proyecto académico · Desarrollo de Sistemas Informáticos</p>
-<p>Universidad Técnica de Manabí</p>
-</footer>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Huellas de Esperanza | Crear reporte
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip" href="#contenido">
+   Saltar al contenido
+  </a>
+  <header class="sidebar">
+   <a class="brand" href="index.html">
+    <span aria-hidden="true" class="brand-mark">
+     H
+    </span>
+    <span>
+     Huellas
+     <span class="brand-small">
+      DE ESPERANZA
+     </span>
+    </span>
+   </a>
+   <nav aria-label="Menú principal">
+    <p class="nav-title">
+     GESTIÓN DE RESCATES
+    </p>
+    <a href="index.html">
+     01 · Dashboard
+    </a>
+    <a aria-current="page" href="reportar.html">
+     02 · Crear reporte
+    </a>
+    <a href="rescates.html">
+     03 · Consultar registros
+    </a>
+   </nav>
+   <div class="sidebar-note">
+    <strong>
+     Nido Animal UI
+    </strong>
+    <p>
+     Diseño adaptable · Unidad 3
+    </p>
+   </div>
+  </header>
+  <main class="workspace" id="contenido">
+   <div class="topline">
+    <span>
+     HUELLAS DE ESPERANZA / FICHA DE INGRESO
+    </span>
+    <span class="version">
+     Actividad 6
+    </span>
+   </div>
+   <div class="page-heading">
+    <p class="eyebrow">
+     SISTEMA DE RESCATE Y ADOPCIÓN
+    </p>
+    <h1>
+     Crear reporte
+    </h1>
+   </div>
+   <section class="panel content-panel">
+    <h2>
+     Formulario de registro
+    </h2>
+    <p>
+     Complete los campos con información clara. Si algún dato no se conoce, evite inventarlo y describa únicamente lo observado.
+    </p>
+    <form action="#" class="report-form" method="get">
+     <fieldset class="form-shell">
+      <legend>
+       Información del animal
+      </legend>
+      <div class="fields">
+       <p class="field">
+        <label for="titulo">
+         Título del caso o nombre provisional:
+        </label>
+        <br/>
+        <input id="titulo" name="titulo" required="" type="text"/>
+       </p>
+       <p class="field">
+        <label for="categoria">
+         Tipo de animal:
+        </label>
+        <br/>
+        <select id="categoria" name="categoria" required="">
+         <option value="">
+          Seleccione una opción
+         </option>
+         <option value="Perros">
+          Perros
+         </option>
+         <option value="Gatos">
+          Gatos
+         </option>
+         <option value="Fauna Silvestre">
+          Fauna Silvestre
+         </option>
+        </select>
+       </p>
+      </div>
+      <fieldset class="priority-group">
+       <legend>
+        Prioridad de atención
+       </legend>
+       <p class="radio-option">
+        <input id="alta" name="urgencia" required="" type="radio" value="Alta"/>
+        <label for="alta">
+         Alta – requiere atención prioritaria
+        </label>
+       </p>
+       <p class="radio-option">
+        <input id="media" name="urgencia" type="radio" value="Media"/>
+        <label for="media">
+         Media – requiere revisión
+        </label>
+       </p>
+       <p class="radio-option">
+        <input id="baja" name="urgencia" type="radio" value="Baja"/>
+        <label for="baja">
+         Baja – situación estable según lo observado
+        </label>
+       </p>
+      </fieldset>
+      <p class="field description-field">
+       <label for="descripcion">
+        Descripción del hallazgo:
+       </label>
+       <br/>
+       <textarea cols="55" id="descripcion" name="descripcion" required="" rows="6"></textarea>
+      </p>
+      <p class="actions">
+       <button class="btn btn-primary" type="submit">
+        Enviar reporte
+       </button>
+       <button class="btn btn-danger" type="reset">
+        Limpiar campos
+       </button>
+       <a class="btn btn-secondary" href="index.html">
+        Volver al panel
+       </a>
+      </p>
+     </fieldset>
+     <p class="form-note">
+      Formulario demostrativo: valida los campos en el navegador; no almacena registros.
+     </p>
+    </form>
+   </section>
+   <footer>
+    <p>
+     Proyecto académico · Desarrollo de Sistemas Informáticos
+    </p>
+    <p>
+     Universidad Técnica de Manabí
+    </p>
+   </footer>
+  </main>
+ </body>
 </html>
